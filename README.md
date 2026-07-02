@@ -11,6 +11,19 @@ cd /workspaces/learning-langchain
 source venv/bin/activate
 ```
 
+## Usage
+
+Activate the repository virtual environment and run example scripts:
+
+```bash
+cd /workspaces/learning-langchain
+source venv/bin/activate
+python chat/chat.py (no need for this things below i just used these to learn basic things)
+python LLMs/llm.py
+python EmbeddingModels/document_simmilarity.py
+python EmbeddingModels/embedding_openai.py
+```
+
 ## Notes
 
 - `venv/` and `.env` are excluded from git in `.gitignore`
