@@ -1,0 +1,6 @@
+# Ignore local environment and Python artifacts
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
